@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Тесты" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="soccer.Tests" />
+    <module name="laba6" />
+    <option name="PROGRAM_PARAMETERS" value="" />
+    <option name="VM_PARAMETERS" value="-Xmx2g -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
